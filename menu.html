@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Aurelia.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Gilda+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <a href="index.html" class="brand-mark" aria-label="Aurelia Home">Aurelia.</a>
+    <div class="header-actions">
+      <a href="booking.html" class="header-book-link">Reserve</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navOverlay">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="hamburger" aria-hidden="true">
+          <span class="line line-1"></span>
+          <span class="line line-2"></span>
+          <span class="line line-3"></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="nav-overlay" id="navOverlay" aria-hidden="true">
+    <div class="nav-overlay-inner">
+      <ul class="nav-primary">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="banquet.html">Banquet Facility</a></li>
+        <li><a href="catering.html">Catering</a></li>
+      </ul>
+      <ul class="nav-secondary">
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="hours.html">Visiting Hours</a></li>
+        <li><a href="menu-kit.html">Menu Kit</a></li>
+        <li><a href="booking.html">Online Booking</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="nav-overlay-meta">
+      <span>Tuesday – Sunday, 5:00 PM – 11:00 PM</span>
+      <span>reservations@aureliadining.com</span>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Full-Bleed Dark Dish Hero (Distinct Menu Identity) -->
+    <section class="page-hero">
+      <div class="page-hero-bg hero-img-anim" data-parallax="0.16" style="background-image: url('images/menu-feature.jpg');"></div>
+      <div class="page-hero-scrim"></div>
+      <div class="container page-hero-content">
+        <h1 class="page-title hero-anim-left">The <span class="page-title-outline">Menu.</span></h1>
+        <p class="page-lead hero-anim-up">
+          Seasonal courses composed daily around coastal harvests, dry-aged cuts, handmade pasta, and a cellar list built for long dinners.
+        </p>
+        <div class="page-actions hero-anim-up hero-anim-delay">
+          <a href="booking.html" class="btn-solid">Reserve a Table</a>
+          <a href="menu-kit.html" class="link-quiet">Download Menu Kit</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Menu Split -->
+    <section class="menu-section">
+      <div class="container menu-split">
+        <div class="menu-left reveal reveal-left">
+          <div class="menu-tabs" role="tablist" aria-label="Menu Categories" style="margin-top:0;">
+            <button class="menu-tab is-active" data-category="starters" role="tab" aria-selected="true">Starters</button>
+            <button class="menu-tab" data-category="mains" role="tab" aria-selected="false">Mains</button>
+            <button class="menu-tab" data-category="desserts" role="tab" aria-selected="false">Desserts</button>
+            <button class="menu-tab" data-category="cellar" role="tab" aria-selected="false">Cellar</button>
+          </div>
+          <div class="menu-list" id="menuList" role="tabpanel"></div>
+          <div class="menu-kit-inline" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center;">
+            <a href="menu-kit.html" class="btn-outline">Open Menu Kit</a>
+            <a href="catering.html" class="link-quiet">Catering Menus</a>
+          </div>
+        </div>
+        <div class="menu-right reveal reveal-right">
+          <div class="menu-visual">
+            <img src="images/menu-feature.jpg" alt="Seared sea scallop with brown butter emulsion" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tasting Menu Hairline Overview -->
+    <section class="band band--surface band--border-top">
+      <div class="container">
+        <h2 class="section-title reveal reveal-up" style="margin-bottom:3rem;">Evening Tasting Progression</h2>
+        <div class="spec-list">
+          <div class="spec-row reveal reveal-left">
+            <span class="spec-key">Five-Course Seasonal</span>
+            <p class="spec-val">Chef's rotating sequence highlighting coastal crudo, handmade pasta, wood-roasted main, and pastry course.</p>
+            <span class="spec-meta">$125 / guest</span>
+          </div>
+          <div class="spec-row reveal reveal-left reveal-delay-1">
+            <span class="spec-key">Seven-Course Signature</span>
+            <p class="spec-val">Full evening tasting menu crafted for the entire table, accommodating vegetarian and gluten-free requests with notice.</p>
+            <span class="spec-meta">$165 / guest</span>
+          </div>
+          <div class="spec-row reveal reveal-left reveal-delay-2">
+            <span class="spec-key">Sommelier Pairing</span>
+            <p class="spec-val">Five curated European and small-producer pours matched directly to the seasonal tasting progression.</p>
+            <span class="spec-meta">$85 / guest</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-links reveal reveal-left">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="banquet.html">Banquet Facility</a>
+        <a href="catering.html">Catering</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="menu-kit.html">Menu Kit</a>
+        <a href="booking.html">Online Booking</a>
+        <a href="hours.html">Visiting Hours</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div class="footer-col footer-center reveal reveal-up reveal-delay-1">
+        <div class="footer-brand">Aurelia.</div>
+        <div class="footer-social-hairline">
+          <a href="gallery.html">IG</a>
+          <span class="hairline-dash"></span>
+          <a href="contact.html">EM</a>
+          <span class="hairline-dash"></span>
+          <a href="booking.html">RS</a>
+        </div>
+      </div>
+      <div class="footer-col footer-info reveal reveal-right reveal-delay-2">
+        <div class="info-block">
+          <p class="info-heading">Visiting Hours</p>
+          <p>Tuesday – Thursday &nbsp; 5:00 PM – 10:30 PM</p>
+          <p>Friday – Saturday &nbsp; 5:00 PM – 11:30 PM</p>
+          <p>Sunday &nbsp; 4:00 PM – 9:30 PM</p>
+        </div>
+        <div class="info-block">
+          <p class="info-heading">Contact</p>
+          <p>248 Mercer Row, Historic Quarter</p>
+          <p>+1 (555) 294-8100</p>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      <span>&copy; 2026 Aurelia Dining &amp; Events. All rights reserved.</span>
+      <a href="contact.html">Inquiries &amp; Policies</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

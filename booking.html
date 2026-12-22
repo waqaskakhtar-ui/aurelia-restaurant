@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Booking — Aurelia.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Gilda+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <a href="index.html" class="brand-mark" aria-label="Aurelia Home">Aurelia.</a>
+    <div class="header-actions">
+      <a href="hours.html" class="header-book-link">Hours</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navOverlay">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="hamburger" aria-hidden="true">
+          <span class="line line-1"></span>
+          <span class="line line-2"></span>
+          <span class="line line-3"></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="nav-overlay" id="navOverlay" aria-hidden="true">
+    <div class="nav-overlay-inner">
+      <ul class="nav-primary">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="banquet.html">Banquet Facility</a></li>
+        <li><a href="catering.html">Catering</a></li>
+      </ul>
+      <ul class="nav-secondary">
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="hours.html">Visiting Hours</a></li>
+        <li><a href="menu-kit.html">Menu Kit</a></li>
+        <li><a href="booking.html">Online Booking</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="nav-overlay-meta">
+      <span>Reservations &amp; Private Events</span>
+      <span>reservations@aureliadining.com</span>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page-hero" style="min-height:48vh;">
+      <div class="page-hero-bg hero-img-anim" data-parallax="0.14" style="background-image: url('images/banquet-hall.jpg');"></div>
+      <div class="page-hero-scrim"></div>
+      <div class="container page-hero-content">
+        <h1 class="page-title hero-anim-left">Online <span class="page-title-outline">Booking.</span></h1>
+        <p class="page-lead hero-anim-up">
+          Reserve a table in the main dining room or inquire about availability for the Grand Banquet Hall and off-site catering.
+        </p>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="container split-grid split-grid--top">
+        <div class="reveal reveal-left">
+          <h2 class="section-title">Request your reservation.</h2>
+          <p class="body-muted" style="margin-top:1.5rem; max-width:42ch;">
+            For same-day parties larger than eight guests, please call our host desk directly at +1 (555) 294-8100.
+          </p>
+          <div style="margin-top:3rem; border-top:1px solid var(--border); padding-top:2rem;">
+            <p class="info-heading">Service Hours</p>
+            <p class="body-muted">Tuesday – Thursday: 5:00 PM – 10:30 PM</p>
+            <p class="body-muted">Friday – Saturday: 5:00 PM – 11:30 PM</p>
+            <p class="body-muted">Sunday: 4:00 PM – 9:30 PM</p>
+          </div>
+        </div>
+
+        <form class="editorial-form reveal reveal-right" data-editorial-form="reservation" novalidate>
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Full name" aria-label="Full name" required />
+            <input type="email" name="email" placeholder="Email address" aria-label="Email address" required />
+          </div>
+          <div class="form-row">
+            <input type="tel" name="phone" placeholder="Phone number" aria-label="Phone number" />
+            <input type="date" name="date" aria-label="Preferred date" required />
+          </div>
+          <div class="form-row">
+            <select name="guests" aria-label="Number of guests">
+              <option value="2">2 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="6">6 Guests</option>
+              <option value="8">8+ Private Dining</option>
+              <option value="64">Conservatory (Up to 64)</option>
+              <option value="220">Grand Banquet Hall (Up to 220)</option>
+            </select>
+            <select name="occasion" aria-label="Reservation type">
+              <option value="Dining">Dinner Reservation</option>
+              <option value="Banquet">Banquet Facility</option>
+              <option value="Catering">Catering Inquiry</option>
+            </select>
+          </div>
+          <textarea name="notes" placeholder="Dietary notes, seating preferences, or event details" aria-label="Notes"></textarea>
+          <div class="form-submit-row">
+            <button type="submit" class="btn-solid">Confirm Request</button>
+            <span class="form-feedback" role="status" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-links reveal reveal-left">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="banquet.html">Banquet Facility</a>
+        <a href="catering.html">Catering</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="menu-kit.html">Menu Kit</a>
+        <a href="booking.html">Online Booking</a>
+        <a href="hours.html">Visiting Hours</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div class="footer-col footer-center reveal reveal-up reveal-delay-1">
+        <div class="footer-brand">Aurelia.</div>
+        <div class="footer-social-hairline">
+          <a href="gallery.html">IG</a>
+          <span class="hairline-dash"></span>
+          <a href="contact.html">EM</a>
+          <span class="hairline-dash"></span>
+          <a href="booking.html">RS</a>
+        </div>
+      </div>
+      <div class="footer-col footer-info reveal reveal-right reveal-delay-2">
+        <div class="info-block">
+          <p class="info-heading">Contact</p>
+          <p>248 Mercer Row, Historic Quarter</p>
+          <p>+1 (555) 294-8100</p>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      <span>&copy; 2026 Aurelia Dining &amp; Events. All rights reserved.</span>
+      <a href="contact.html">Inquiries &amp; Policies</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

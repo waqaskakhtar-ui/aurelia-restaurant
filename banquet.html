@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Banquet Facility — Aurelia.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Gilda+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <a href="index.html" class="brand-mark" aria-label="Aurelia Home">Aurelia.</a>
+    <div class="header-actions">
+      <a href="booking.html?type=banquet" class="header-book-link">Inquire</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navOverlay">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="hamburger" aria-hidden="true">
+          <span class="line line-1"></span>
+          <span class="line line-2"></span>
+          <span class="line line-3"></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="nav-overlay" id="navOverlay" aria-hidden="true">
+    <div class="nav-overlay-inner">
+      <ul class="nav-primary">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="banquet.html">Banquet Facility</a></li>
+        <li><a href="catering.html">Catering</a></li>
+      </ul>
+      <ul class="nav-secondary">
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="hours.html">Visiting Hours</a></li>
+        <li><a href="menu-kit.html">Menu Kit</a></li>
+        <li><a href="booking.html">Online Booking</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="nav-overlay-meta">
+      <span>Private Events · Up to 220 Seated Guests</span>
+      <span>events@aureliadining.com</span>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Monumental Architectural Hero (Distinct Banquet Identity) -->
+    <section class="page-hero" style="min-height: 78vh;">
+      <div class="page-hero-bg hero-img-anim" data-parallax="0.18" style="background-image: url('images/banquet-hall.jpg');"></div>
+      <div class="page-hero-scrim"></div>
+      <div class="container page-hero-content">
+        <h1 class="page-title hero-anim-left">The Grand <span class="page-title-outline">Banquet Hall.</span></h1>
+        <p class="page-lead hero-anim-up">
+          Vaulted timber ceilings, warm antique-brass chandeliers, and a dedicated culinary brigade for weddings, galas, and private milestone dinners.
+        </p>
+        <div class="page-actions hero-anim-up hero-anim-delay">
+          <a href="booking.html?type=banquet" class="btn-solid">Reserve the Hall</a>
+          <a href="menu-kit.html" class="link-quiet">Floorplan &amp; Menu Kit</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Venue Spaces & Capacities -->
+    <section class="band">
+      <div class="container">
+        <h2 class="section-title reveal reveal-up" style="margin-bottom:3.5rem;">Rooms &amp; Capacity</h2>
+        <div class="spec-list">
+          <div class="spec-row reveal reveal-left">
+            <span class="spec-key">The Grand Hall</span>
+            <p class="spec-val">Full vaulted hall with custom dimming, integrated acoustic system, private bar, and flexible long-table or round seating.</p>
+            <span class="spec-meta">Up to 220 seated</span>
+          </div>
+          <div class="spec-row reveal reveal-left reveal-delay-1">
+            <span class="spec-key">The Conservatory Room</span>
+            <p class="spec-val">Arched-window salon suited for rehearsal dinners, anniversary toasts, and executive boardroom lunches.</p>
+            <span class="spec-meta">Up to 64 seated</span>
+          </div>
+          <div class="spec-row reveal reveal-left reveal-delay-2">
+            <span class="spec-key">The Cellar Table</span>
+            <p class="spec-val">Intimate stone-walled room beside our wine archive for private tasting flights and confidential celebrations.</p>
+            <span class="spec-meta">Up to 18 seated</span>
+          </div>
+          <div class="spec-row reveal reveal-left">
+            <span class="spec-key">Cocktail Reception</span>
+            <p class="spec-val">Standing reception flow across the Grand Hall and foyer with passed hors d'oeuvres and sommelier stations.</p>
+            <span class="spec-meta">Up to 300 standing</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Split Visual & CTA -->
+    <section class="band band--surface band--border-top">
+      <div class="container split-grid">
+        <div class="reveal reveal-left">
+          <h2 class="section-title">Arrange a private walkthrough.</h2>
+          <p class="body-muted" style="margin:1.5rem 0 2.5rem; max-width:48ch;">
+            Our events director coordinates floorplans, floral partnerships, audio-visual setups, and custom tasting menus before your date is locked.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:center;">
+            <a href="booking.html?type=banquet" class="btn-solid">Request Date Availability</a>
+            <a href="gallery.html" class="link-quiet">View Venue Photos</a>
+          </div>
+        </div>
+        <div class="split-media split-media--wide reveal reveal-right">
+          <img src="images/banquet-hall.jpg" alt="Long candlelit gala tables inside the banquet hall" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-links reveal reveal-left">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="banquet.html">Banquet Facility</a>
+        <a href="catering.html">Catering</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="menu-kit.html">Menu Kit</a>
+        <a href="booking.html">Online Booking</a>
+        <a href="hours.html">Visiting Hours</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div class="footer-col footer-center reveal reveal-up reveal-delay-1">
+        <div class="footer-brand">Aurelia.</div>
+        <div class="footer-social-hairline">
+          <a href="gallery.html">IG</a>
+          <span class="hairline-dash"></span>
+          <a href="contact.html">EM</a>
+          <span class="hairline-dash"></span>
+          <a href="booking.html">RS</a>
+        </div>
+      </div>
+      <div class="footer-col footer-info reveal reveal-right reveal-delay-2">
+        <div class="info-block">
+          <p class="info-heading">Events Desk</p>
+          <p>events@aureliadining.com</p>
+          <p>+1 (555) 294-8102</p>
+        </div>
+        <div class="info-block">
+          <p class="info-heading">Address</p>
+          <p>248 Mercer Row, Historic Quarter</p>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      <span>&copy; 2026 Aurelia Dining &amp; Events. All rights reserved.</span>
+      <a href="contact.html">Inquiries &amp; Policies</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

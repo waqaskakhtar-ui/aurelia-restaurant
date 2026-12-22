@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurelia. — Fine Dining, Banquet Hall &amp; Private Catering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Gilda+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <a href="index.html" class="brand-mark" aria-label="Aurelia Home">Aurelia.</a>
+    <div class="header-actions">
+      <a href="booking.html" class="header-book-link">Reserve</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navOverlay">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="hamburger" aria-hidden="true">
+          <span class="line line-1"></span>
+          <span class="line line-2"></span>
+          <span class="line line-3"></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="nav-overlay" id="navOverlay" aria-hidden="true">
+    <div class="nav-overlay-inner">
+      <ul class="nav-primary">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="banquet.html">Banquet Facility</a></li>
+        <li><a href="catering.html">Catering</a></li>
+      </ul>
+      <ul class="nav-secondary">
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="hours.html">Visiting Hours</a></li>
+        <li><a href="menu-kit.html">Menu Kit</a></li>
+        <li><a href="booking.html">Online Booking</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="nav-overlay-meta">
+      <span>Tuesday – Sunday, 5:00 PM – 11:00 PM</span>
+      <span>reservations@aureliadining.com</span>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Asymmetric 60/40 Hero -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="images/hero-dining.jpg" alt="Candlelit fine dining room at dusk" class="hero-img-anim" />
+        <div class="hero-scrim"></div>
+      </div>
+      <div class="hero-panel">
+        <h1 class="hero-title">
+          <span class="hero-title-solid hero-anim-left">Restaurant</span>
+          <span class="hero-title-outline hero-anim-right">Aurelia.</span>
+        </h1>
+        <p class="hero-lead hero-anim-up">
+          Seasonal fine dining, a grand private banquet hall, and bespoke catering designed for unhurried evenings and milestone gatherings.
+        </p>
+        <div class="hero-links hero-anim-up hero-anim-delay">
+          <a href="booking.html" class="btn-solid">Book a Table</a>
+          <a href="menu.html" class="link-quiet">Explore Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual Outlined Display Marquee -->
+    <section class="marquee-band" aria-hidden="true">
+      <div class="marquee-row marquee-left">
+        <span>Fine Dining &nbsp;&middot;&nbsp; Banquet Hall &nbsp;&middot;&nbsp; Private Catering &nbsp;&middot;&nbsp; Fine Dining &nbsp;&middot;&nbsp; Banquet Hall &nbsp;&middot;&nbsp; Private Catering &nbsp;&middot;&nbsp;</span>
+        <span>Fine Dining &nbsp;&middot;&nbsp; Banquet Hall &nbsp;&middot;&nbsp; Private Catering &nbsp;&middot;&nbsp; Fine Dining &nbsp;&middot;&nbsp; Banquet Hall &nbsp;&middot;&nbsp; Private Catering &nbsp;&middot;&nbsp;</span>
+      </div>
+      <div class="marquee-row marquee-right">
+        <span>Seasonal Tasting &nbsp;&middot;&nbsp; Grand Celebrations &nbsp;&middot;&nbsp; Curated Cellar &nbsp;&middot;&nbsp; Seasonal Tasting &nbsp;&middot;&nbsp; Grand Celebrations &nbsp;&middot;&nbsp; Curated Cellar &nbsp;&middot;&nbsp;</span>
+        <span>Seasonal Tasting &nbsp;&middot;&nbsp; Grand Celebrations &nbsp;&middot;&nbsp; Curated Cellar &nbsp;&middot;&nbsp; Seasonal Tasting &nbsp;&middot;&nbsp; Grand Celebrations &nbsp;&middot;&nbsp; Curated Cellar &nbsp;&middot;&nbsp;</span>
+      </div>
+    </section>
+
+    <!-- Editorial About Preview -->
+    <section class="about-section">
+      <div class="container about-inner reveal reveal-up">
+        <h2 class="section-title about-title">An enduring house for the table and the gathering.</h2>
+        <p class="about-copy">
+          Behind arched stone windows and candlelight, Aurelia brings classical European craft to contemporary hospitality. From intimate tasting menus in the main dining room to seated banquets for two hundred guests, every evening is paced around warmth and restraint.
+        </p>
+        <div style="margin-top: 2.5rem;">
+          <a href="about.html" class="link-quiet">Discover Our Story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-Bleed Menu Parallax Preview -->
+    <section class="parallax-feature">
+      <div class="parallax-bg" data-parallax="0.18" style="background-image: url('images/menu-feature.jpg');"></div>
+      <div class="parallax-scrim-left"></div>
+      <div class="container parallax-content reveal reveal-left">
+        <h2 class="section-title">A seasonal menu shaped by craft.</h2>
+        <p class="body-soft parallax-copy">
+          Composed daily from coastal harvests, heritage farms, and an evolving cellar list curated for every course.
+        </p>
+        <div class="parallax-actions">
+          <a href="menu.html" class="btn-solid">View Full Menu</a>
+          <a href="menu-kit.html" class="link-quiet">Menu Kit</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banquet & Catering Monumental Frames -->
+    <section class="showcase-section">
+      <div class="container showcase-header reveal reveal-up">
+        <h2 class="section-title">Banquet &amp; Private Catering</h2>
+        <p class="body-muted showcase-sub">
+          Architectural rooms for weddings, galas, and executive dinners, alongside off-site catering executed to the same standard as our dining room.
+        </p>
+        <a href="booking.html?type=banquet" class="btn-outline">Inquire for Events</a>
+      </div>
+
+      <div class="showcase-grid">
+        <article class="showcase-frame reveal reveal-left">
+          <img src="images/banquet-hall.jpg" alt="Grand banquet hall set for an evening gala" />
+          <div class="showcase-gradient"></div>
+          <div class="showcase-caption">
+            <h3>The Grand Banquet Hall</h3>
+            <p>Up to 220 seated guests &middot; Custom lighting &middot; Dedicated culinary brigade</p>
+            <a href="banquet.html" class="btn-outline">Explore Banquet Facility</a>
+          </div>
+        </article>
+
+        <article class="showcase-frame reveal reveal-right">
+          <img src="images/catering-spread.jpg" alt="Private catering spread on dark slate" />
+          <div class="showcase-gradient"></div>
+          <div class="showcase-caption">
+            <h3>Private Catering &amp; Galas</h3>
+            <p>Off-site plated dinners &middot; Cocktail receptions &middot; Sommelier pairings</p>
+            <a href="catering.html" class="btn-outline">Explore Catering</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Gallery Teaser Strip -->
+    <section class="gallery-section">
+      <div class="container gallery-heading reveal reveal-up" style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:1rem;">
+        <h2 class="section-title">Gallery</h2>
+        <a href="gallery.html" class="link-quiet">View All Photographs</a>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-item reveal reveal-left" data-src="images/hero-dining.jpg" aria-label="View dining room photograph">
+          <img src="images/hero-dining.jpg" alt="Main dining room at dusk" />
+        </button>
+        <button class="gallery-item reveal reveal-up reveal-delay-1" data-src="images/banquet-hall.jpg" aria-label="View banquet hall photograph">
+          <img src="images/banquet-hall.jpg" alt="Grand banquet hall candlelit setup" />
+        </button>
+        <button class="gallery-item reveal reveal-right reveal-delay-2" data-src="images/catering-spread.jpg" aria-label="View catering spread photograph">
+          <img src="images/catering-spread.jpg" alt="Curated catering hors d'oeuvres and wine" />
+        </button>
+      </div>
+    </section>
+
+    <!-- Online Booking CTA Band -->
+    <section class="booking-band">
+      <div class="parallax-bg" data-parallax="0.14" style="background-image: url('images/banquet-hall.jpg');"></div>
+      <div class="booking-scrim"></div>
+      <div class="container" style="position:relative; z-index:2; text-align:center; max-width:760px;">
+        <div class="reveal reveal-up">
+          <h2 class="section-title">Reserve your evening with us.</h2>
+          <p class="body-muted" style="margin:1.5rem auto 2.5rem; max-width:54ch;">
+            Book a table in the main dining room, check visiting hours, or request availability for private banquets and catering.
+          </p>
+          <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:2rem; align-items:center;">
+            <a href="booking.html" class="btn-solid">Online Booking</a>
+            <a href="hours.html" class="link-quiet">Visiting Hours</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-links reveal reveal-left">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="banquet.html">Banquet Facility</a>
+        <a href="catering.html">Catering</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="menu-kit.html">Menu Kit</a>
+        <a href="booking.html">Online Booking</a>
+        <a href="hours.html">Visiting Hours</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+
+      <div class="footer-col footer-center reveal reveal-up reveal-delay-1">
+        <div class="footer-brand">Aurelia.</div>
+        <div class="footer-social-hairline" aria-label="Social links">
+          <a href="gallery.html" aria-label="Instagram">IG</a>
+          <span class="hairline-dash"></span>
+          <a href="contact.html" aria-label="Email">EM</a>
+          <span class="hairline-dash"></span>
+          <a href="booking.html" aria-label="Reservations">RS</a>
+        </div>
+      </div>
+
+      <div class="footer-col footer-info reveal reveal-right reveal-delay-2">
+        <div class="info-block">
+          <p class="info-heading">Visiting Hours</p>
+          <p>Tuesday – Thursday &nbsp; 5:00 PM – 10:30 PM</p>
+          <p>Friday – Saturday &nbsp; 5:00 PM – 11:30 PM</p>
+          <p>Sunday &nbsp; 4:00 PM – 9:30 PM</p>
+          <p class="body-muted">Closed Mondays (Open for private banquets)</p>
+        </div>
+        <div class="info-block">
+          <p class="info-heading">Contact</p>
+          <p>248 Mercer Row, Historic Quarter</p>
+          <p>+1 (555) 294-8100</p>
+          <p>reservations@aureliadining.com</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-legal">
+      <span>&copy; 2026 Aurelia Dining &amp; Events. All rights reserved.</span>
+      <a href="contact.html">Inquiries &amp; Policies</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image preview">Close</button>
+    <img src="" alt="" id="lightboxImg" />
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

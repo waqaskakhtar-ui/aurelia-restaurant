@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Aurelia.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Gilda+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <a href="index.html" class="brand-mark" aria-label="Aurelia Home">Aurelia.</a>
+    <div class="header-actions">
+      <a href="booking.html" class="header-book-link">Reserve</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navOverlay">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="hamburger" aria-hidden="true">
+          <span class="line line-1"></span>
+          <span class="line line-2"></span>
+          <span class="line line-3"></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="nav-overlay" id="navOverlay" aria-hidden="true">
+    <div class="nav-overlay-inner">
+      <ul class="nav-primary">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="banquet.html">Banquet Facility</a></li>
+        <li><a href="catering.html">Catering</a></li>
+      </ul>
+      <ul class="nav-secondary">
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="hours.html">Visiting Hours</a></li>
+        <li><a href="menu-kit.html">Menu Kit</a></li>
+        <li><a href="booking.html">Online Booking</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="nav-overlay-meta">
+      <span>Tuesday – Sunday, 5:00 PM – 11:00 PM</span>
+      <span>reservations@aureliadining.com</span>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Split Editorial Hero (Distinct About Identity) -->
+    <section class="page-hero page-hero--split">
+      <div class="page-hero-copy">
+        <h1 class="page-title hero-anim-left">Our Story &amp; <span class="page-title-outline">Heritage.</span></h1>
+        <p class="page-lead hero-anim-up">
+          Founded as a quiet house for seasonal cooking and celebratory gatherings, Aurelia honors classic hospitality without stiffness or excess.
+        </p>
+        <div class="page-actions hero-anim-up hero-anim-delay">
+          <a href="menu.html" class="btn-solid">Explore Menu</a>
+          <a href="banquet.html" class="link-quiet">See Our Hall</a>
+        </div>
+      </div>
+      <div class="page-hero-media">
+        <img src="images/hero-dining.jpg" alt="Aurelia dining room architecture" class="hero-img-anim" />
+      </div>
+    </section>
+
+    <!-- Philosophy Statement -->
+    <section class="band">
+      <div class="container split-grid">
+        <div class="reveal reveal-left">
+          <h2 class="section-title">Restraint on the plate. Warmth in the room.</h2>
+        </div>
+        <div class="reveal reveal-right">
+          <p class="body-muted" style="font-size:1.125rem; line-height:1.9;">
+            Every ingredient enters the kitchen with a provenance we know firsthand. Our brigade works directly with coastal line-fishermen, regional growers, and family vineyards to shape a dining experience that feels rooted, generous, and unhurried. Whether you are seated for a table of two or hosting a two-hundred-guest gala in the banquet hall, the discipline stays identical.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Heritage Hairline Timeline -->
+    <section class="band band--surface band--border-top">
+      <div class="container">
+        <h2 class="section-title reveal reveal-up" style="margin-bottom:3.5rem;">Chapters</h2>
+        <div class="spec-list">
+          <div class="spec-row reveal reveal-left">
+            <span class="spec-key">2014</span>
+            <p class="spec-val">The doors opened inside the restored Mercer Row stone house with thirty-eight candlelit seats and a single wood-fired hearth.</p>
+            <span class="spec-meta">Opening</span>
+          </div>
+          <div class="spec-row reveal reveal-left reveal-delay-1">
+            <span class="spec-key">2018</span>
+            <p class="spec-val">Expansion of the vaulted Grand Banquet Hall and dedicated private events kitchen for weddings, galas, and executive dinners.</p>
+            <span class="spec-meta">Banquet Hall</span>
+          </div>
+          <div class="spec-row reveal reveal-left reveal-delay-2">
+            <span class="spec-key">2023</span>
+            <p class="spec-val">Launch of our off-site catering brigade and curated cellar program bringing Aurelia service directly to private estates and venues.</p>
+            <span class="spec-meta">Catering</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Image & Next Page Split -->
+    <section class="band">
+      <div class="container split-grid">
+        <div class="split-media split-media--wide reveal reveal-left">
+          <img src="images/menu-feature.jpg" alt="Seasonal dish crafted at Aurelia" />
+        </div>
+        <div class="reveal reveal-right">
+          <h2 class="section-title">Experience the table in person.</h2>
+          <p class="body-muted" style="margin:1.5rem 0 2.5rem; max-width:46ch;">
+            Reserve a dinner table or inspect our visiting hours before planning your evening at Mercer Row.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:center;">
+            <a href="booking.html" class="btn-solid">Book a Table</a>
+            <a href="hours.html" class="link-quiet">Visiting Hours</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-links reveal reveal-left">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="banquet.html">Banquet Facility</a>
+        <a href="catering.html">Catering</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="menu-kit.html">Menu Kit</a>
+        <a href="booking.html">Online Booking</a>
+        <a href="hours.html">Visiting Hours</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div class="footer-col footer-center reveal reveal-up reveal-delay-1">
+        <div class="footer-brand">Aurelia.</div>
+        <div class="footer-social-hairline">
+          <a href="gallery.html">IG</a>
+          <span class="hairline-dash"></span>
+          <a href="contact.html">EM</a>
+          <span class="hairline-dash"></span>
+          <a href="booking.html">RS</a>
+        </div>
+      </div>
+      <div class="footer-col footer-info reveal reveal-right reveal-delay-2">
+        <div class="info-block">
+          <p class="info-heading">Visiting Hours</p>
+          <p>Tuesday – Thursday &nbsp; 5:00 PM – 10:30 PM</p>
+          <p>Friday – Saturday &nbsp; 5:00 PM – 11:30 PM</p>
+          <p>Sunday &nbsp; 4:00 PM – 9:30 PM</p>
+        </div>
+        <div class="info-block">
+          <p class="info-heading">Contact</p>
+          <p>248 Mercer Row, Historic Quarter</p>
+          <p>+1 (555) 294-8100</p>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      <span>&copy; 2026 Aurelia Dining &amp; Events. All rights reserved.</span>
+      <a href="contact.html">Inquiries &amp; Policies</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

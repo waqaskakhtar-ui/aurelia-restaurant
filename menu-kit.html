@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu Kit — Aurelia.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Gilda+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <a href="index.html" class="brand-mark" aria-label="Aurelia Home">Aurelia.</a>
+    <div class="header-actions">
+      <a href="booking.html" class="header-book-link">Reserve</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navOverlay">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="hamburger" aria-hidden="true">
+          <span class="line line-1"></span>
+          <span class="line line-2"></span>
+          <span class="line line-3"></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="nav-overlay" id="navOverlay" aria-hidden="true">
+    <div class="nav-overlay-inner">
+      <ul class="nav-primary">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="banquet.html">Banquet Facility</a></li>
+        <li><a href="catering.html">Catering</a></li>
+      </ul>
+      <ul class="nav-secondary">
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="hours.html">Visiting Hours</a></li>
+        <li><a href="menu-kit.html">Menu Kit</a></li>
+        <li><a href="booking.html">Online Booking</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="nav-overlay-meta">
+      <span>Press, Event Planners &amp; Private Hosts</span>
+      <span>events@aureliadining.com</span>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page-hero" style="min-height:48vh; background:var(--bg);">
+      <div class="container page-hero-content">
+        <h1 class="page-title hero-anim-left">Menu <span class="page-title-outline">Kit.</span></h1>
+        <p class="page-lead hero-anim-up">
+          Complete printable menus, banquet facility specifications, wine pairing lists, and off-site catering dossiers ready for planning and review.
+        </p>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="container">
+        <div class="spec-list">
+          <a href="menu.html" class="spec-row reveal reveal-left">
+            <span class="spec-key">A la Carte &amp; Seasonal Tasting Menu</span>
+            <p class="spec-val">Current dinner starters, mains, desserts, five-course and seven-course tasting sequences with dietary indicators.</p>
+            <span class="spec-meta">PDF &middot; 2.4 MB</span>
+          </a>
+          <a href="banquet.html" class="spec-row reveal reveal-left reveal-delay-1">
+            <span class="spec-key">Banquet Facility &amp; Capacity Guide</span>
+            <p class="spec-val">Architectural layouts for the Grand Hall, Conservatory Room, and Cellar Table including seated and standing capacities.</p>
+            <span class="spec-meta">PDF &middot; 4.1 MB</span>
+          </a>
+          <a href="catering.html" class="spec-row reveal reveal-left reveal-delay-2">
+            <span class="spec-key">Private Catering &amp; Wine Pairing Dossier</span>
+            <p class="spec-val">Off-site plated dinner packages, cocktail reception hors d'oeuvres, staffing ratios, and sommelier beverage tiers.</p>
+            <span class="spec-meta">PDF &middot; 1.8 MB</span>
+          </a>
+          <a href="contact.html" class="spec-row reveal reveal-left">
+            <span class="spec-key">Cellar Archive &amp; Spirits List</span>
+            <p class="spec-val">By-the-glass selections, old-world reserve bottles, Champagne growers, and signature smoked cocktail menu.</p>
+            <span class="spec-meta">PDF &middot; 1.5 MB</span>
+          </a>
+        </div>
+
+        <div class="reveal reveal-up" style="margin-top:3.5rem; display:flex; flex-wrap:wrap; gap:2rem; align-items:center;">
+          <a href="booking.html?type=catering" class="btn-solid">Request Custom Event Menu</a>
+          <a href="contact.html" class="link-quiet">Speak With Events Desk</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-links reveal reveal-left">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="banquet.html">Banquet Facility</a>
+        <a href="catering.html">Catering</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="menu-kit.html">Menu Kit</a>
+        <a href="booking.html">Online Booking</a>
+        <a href="hours.html">Visiting Hours</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div class="footer-col footer-center reveal reveal-up reveal-delay-1">
+        <div class="footer-brand">Aurelia.</div>
+        <div class="footer-social-hairline">
+          <a href="gallery.html">IG</a>
+          <span class="hairline-dash"></span>
+          <a href="contact.html">EM</a>
+          <span class="hairline-dash"></span>
+          <a href="booking.html">RS</a>
+        </div>
+      </div>
+      <div class="footer-col footer-info reveal reveal-right reveal-delay-2">
+        <div class="info-block">
+          <p class="info-heading">Events Desk</p>
+          <p>events@aureliadining.com</p>
+          <p>+1 (555) 294-8102</p>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      <span>&copy; 2026 Aurelia Dining &amp; Events. All rights reserved.</span>
+      <a href="contact.html">Inquiries &amp; Policies</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

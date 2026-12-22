@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catering — Aurelia.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Gilda+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <a href="index.html" class="brand-mark" aria-label="Aurelia Home">Aurelia.</a>
+    <div class="header-actions">
+      <a href="booking.html?type=catering" class="header-book-link">Inquire</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navOverlay">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="hamburger" aria-hidden="true">
+          <span class="line line-1"></span>
+          <span class="line line-2"></span>
+          <span class="line line-3"></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="nav-overlay" id="navOverlay" aria-hidden="true">
+    <div class="nav-overlay-inner">
+      <ul class="nav-primary">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="banquet.html">Banquet Facility</a></li>
+        <li><a href="catering.html">Catering</a></li>
+      </ul>
+      <ul class="nav-secondary">
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="hours.html">Visiting Hours</a></li>
+        <li><a href="menu-kit.html">Menu Kit</a></li>
+        <li><a href="booking.html">Online Booking</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="nav-overlay-meta">
+      <span>Off-Site Plated Dinners &amp; Receptions</span>
+      <span>events@aureliadining.com</span>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Reversed Split Hero (Distinct Catering Identity) -->
+    <section class="page-hero page-hero--split">
+      <div class="page-hero-media">
+        <img src="images/catering-spread.jpg" alt="Upscale catering spread on dark slate" class="hero-img-anim" />
+      </div>
+      <div class="page-hero-copy">
+        <h1 class="page-title hero-anim-right">Private <span class="page-title-outline">Catering.</span></h1>
+        <p class="page-lead hero-anim-up">
+          Our kitchen, cellar, and service team brought directly to private residences, cultural institutions, and corporate gatherings.
+        </p>
+        <div class="page-actions hero-anim-up hero-anim-delay">
+          <a href="booking.html?type=catering" class="btn-solid">Request a Proposal</a>
+          <a href="menu-kit.html" class="link-quiet">Menu Kit</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catering Formats -->
+    <section class="band">
+      <div class="container">
+        <h2 class="section-title reveal reveal-up" style="margin-bottom:3.5rem;">Catering Formats</h2>
+        <div class="spec-list">
+          <div class="spec-row reveal reveal-left">
+            <span class="spec-key">Seated Plated Dinners</span>
+            <p class="spec-val">Multi-course menus cooked fresh on-site with full linen, tableware, and uniformed dining room staff.</p>
+            <span class="spec-meta">20 – 300 guests</span>
+          </div>
+          <div class="spec-row reveal reveal-left reveal-delay-1">
+            <span class="spec-key">Cocktail Receptions</span>
+            <p class="spec-val">Tray-passed seasonal canapes, raw bar displays, and curated wine or bespoke cocktail service.</p>
+            <span class="spec-meta">40 – 450 guests</span>
+          </div>
+          <div class="spec-row reveal reveal-left reveal-delay-2">
+            <span class="spec-key">Executive Gatherings</span>
+            <p class="spec-val">Refined multi-course lunches and private boardroom dinners delivered with quiet, punctual execution.</p>
+            <span class="spec-meta">12 – 120 guests</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Process Band -->
+    <section class="band band--surface band--border-top">
+      <div class="container split-grid split-grid--top">
+        <div class="reveal reveal-left">
+          <h2 class="section-title">Tailored around your venue and guest list.</h2>
+          <p class="body-muted" style="margin-top:1.5rem; max-width:46ch;">
+            Share your event date, expected headcount, and location. We return a tailored menu proposal, staffing outline, and beverage pairing sheet within one business day.
+          </p>
+        </div>
+        <div class="reveal reveal-right">
+          <div class="spec-list">
+            <div class="spec-row spec-row--2col">
+              <span class="spec-key">Custom Tasting</span>
+              <span class="spec-val">Private preview dinner available for wedding and gala bookings.</span>
+            </div>
+            <div class="spec-row spec-row--2col">
+              <span class="spec-key">Dietary Care</span>
+              <span class="spec-val">Dedicated vegetarian, vegan, kosher-style, and allergy-safe prep.</span>
+            </div>
+            <div class="spec-row spec-row--2col">
+              <span class="spec-key">Full Logistics</span>
+              <span class="spec-val">China, glassware, linen, mobile ovens, and clean teardown included.</span>
+            </div>
+          </div>
+          <div style="margin-top:2.5rem;">
+            <a href="booking.html?type=catering" class="btn-outline">Start Catering Inquiry</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-links reveal reveal-left">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="banquet.html">Banquet Facility</a>
+        <a href="catering.html">Catering</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="menu-kit.html">Menu Kit</a>
+        <a href="booking.html">Online Booking</a>
+        <a href="hours.html">Visiting Hours</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div class="footer-col footer-center reveal reveal-up reveal-delay-1">
+        <div class="footer-brand">Aurelia.</div>
+        <div class="footer-social-hairline">
+          <a href="gallery.html">IG</a>
+          <span class="hairline-dash"></span>
+          <a href="contact.html">EM</a>
+          <span class="hairline-dash"></span>
+          <a href="booking.html">RS</a>
+        </div>
+      </div>
+      <div class="footer-col footer-info reveal reveal-right reveal-delay-2">
+        <div class="info-block">
+          <p class="info-heading">Catering Desk</p>
+          <p>events@aureliadining.com</p>
+          <p>+1 (555) 294-8102</p>
+        </div>
+        <div class="info-block">
+          <p class="info-heading">Address</p>
+          <p>248 Mercer Row, Historic Quarter</p>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      <span>&copy; 2026 Aurelia Dining &amp; Events. All rights reserved.</span>
+      <a href="contact.html">Inquiries &amp; Policies</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
